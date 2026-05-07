@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FIRE SIXTEEN — SSC 2026 Official Jersey</title>
+<meta name="description" content="FIRE SIXTEEN SSC 2026 official esports-style jersey. Built with passion, unity, and fire. Pre-order yours now." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader-ring"></div>
+  <div class="loader-text">FIRE SIXTEEN</div>
+</div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Particles -->
+<canvas id="particles"></canvas>
+
+<!-- Navbar -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">FIRE<span>16</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#jersey">Jersey</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#team">Team</a>
+      <a href="#size">Size Chart</a>
+      <a href="#faq">FAQ</a>
+      <a href="#cta" class="btn btn-glow nav-cta">ORDER NOW</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hex-overlay"></div>
+  <div class="container hero-inner">
+    <div class="hero-text reveal">
+      <div class="badge">SSC 2026 · OFFICIAL DROP</div>
+      <h1>FIRE <span class="flame-text">SIXTEEN</span></h1>
+      <h2>SSC 2026 OFFICIAL JERSEY</h2>
+      <p>Built with passion, unity, and fire.</p>
+      <div class="hero-buttons">
+        <a href="#cta" class="btn btn-glow">PRE ORDER NOW</a>
+        <a href="#gallery" class="btn btn-outline">VIEW GALLERY</a>
+      </div>
+    </div>
+    <div class="hero-jersey reveal">
+      <div class="fire-glow"></div>
+      <img src="assets/jersey.png" alt="FIRE SIXTEEN Jersey" class="jersey-img float" />
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat-card reveal"><div class="num" data-count="160">0</div><div class="label">Total Players</div></div>
+    <div class="stat-card reveal"><div class="num" data-count="128">0</div><div class="label">Confirmed Orders</div></div>
+    <div class="stat-card reveal"><div class="num" data-count="12">0</div><div class="label">Teams</div></div>
+    <div class="stat-card reveal"><div class="num" data-count="4">0</div><div class="label">Jersey Variants</div></div>
+  </div>
+</section>
+
+<!-- Jersey Details -->
+<section class="jersey-section" id="jersey">
+  <div class="container">
+    <h2 class="section-title reveal">THE <span class="flame-text">JERSEY</span></h2>
+    <p class="section-sub reveal">Engineered for warriors. Designed to ignite.</p>
+    <div class="jersey-grid">
+      <div class="feature reveal"><h3>Custom Name Print</h3><p>Your name, your fire. HD sublimation.</p></div>
+      <div class="feature reveal"><h3>Batch Logo</h3><p>SSC 2026 emblem stitched in flame.</p></div>
+      <div class="feature reveal"><h3>Premium Fabric</h3><p>340 GSM micro-mesh polyester.</p></div>
+      <div class="jersey-center reveal">
+        <div class="fire-glow small"></div>
+        <img src="assets/jersey-back.png" alt="Jersey back" />
+      </div>
+      <div class="feature reveal"><h3>Breathable Material</h3><p>Air-flow weave keeps you cool.</p></div>
+      <div class="feature reveal"><h3>Sports Fit</h3><p>Athletic cut, full range of motion.</p></div>
+      <div class="feature reveal"><h3>HD Print Technology</h3><p>Vibrant colors that never fade.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <h2 class="section-title reveal">GALLERY</h2>
+    <p class="section-sub reveal">Caught in flames.</p>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal tilt"><img src="assets/gallery1.jpg" alt="Team"><div class="overlay">FIRE SQUAD</div></div>
+      <div class="gallery-item reveal tilt"><img src="assets/gallery3.jpg" alt="Player"><div class="overlay">PLAYER 16</div></div>
+      <div class="gallery-item reveal tilt"><img src="assets/gallery2.jpg" alt="Fabric"><div class="overlay">PREMIUM FABRIC</div></div>
+      <div class="gallery-item reveal tilt"><img src="assets/gallery4.jpg" alt="Jersey"><div class="overlay">FLAME EDITION</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="team" id="team">
+  <div class="container">
+    <h2 class="section-title reveal">THE <span class="flame-text">TEAM</span></h2>
+    <p class="section-sub reveal">Sixteen names. One fire.</p>
+    <input type="text" id="playerSearch" placeholder="Search player..." class="search-input reveal" />
+    <div class="team-carousel">
+      <button class="carousel-btn prev" id="prevBtn">‹</button>
+      <div class="team-track" id="teamTrack"></div>
+      <button class="carousel-btn next" id="nextBtn">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- Size Chart -->
+<section class="size-section" id="size">
+  <div class="container">
+    <h2 class="section-title reveal">SIZE CHART</h2>
+    <p class="section-sub reveal">Find your perfect fit.</p>
+    <div class="table-wrap reveal">
+      <table class="size-table">
+        <thead><tr><th>Size</th><th>Chest (in)</th><th>Length (in)</th><th>Shoulder (in)</th></tr></thead>
+        <tbody>
+          <tr><td>S</td><td>36</td><td>26</td><td>16</td></tr>
+          <tr><td>M</td><td>38</td><td>27</td><td>17</td></tr>
+          <tr><td>L</td><td>40</td><td>28</td><td>18</td></tr>
+          <tr><td>XL</td><td>42</td><td>29</td><td>19</td></tr>
+          <tr><td>XXL</td><td>44</td><td>30</td><td>20</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <h2 class="section-title reveal">FAQ</h2>
+    <div class="accordion reveal">
+      <div class="acc-item"><button class="acc-q">When will delivery start?<span>+</span></button><div class="acc-a"><p>Delivery begins 3 weeks after pre-orders close.</p></div></div>
+      <div class="acc-item"><button class="acc-q">Can jersey numbers be customized?<span>+</span></button><div class="acc-a"><p>Yes — pick any number 0–99 plus your name.</p></div></div>
+      <div class="acc-item"><button class="acc-q">Is online payment available?<span>+</span></button><div class="acc-a"><p>UPI, cards, wallets — all supported securely.</p></div></div>
+      <div class="acc-item"><button class="acc-q">How long does production take?<span>+</span></button><div class="acc-a"><p>Production runs ~14 days post order confirmation.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+<section class="final-cta" id="cta">
+  <div class="container reveal">
+    <h2>READY TO WEAR THE <span class="flame-text">FIRE?</span></h2>
+    <a href="#" class="btn btn-glow big">RESERVE YOUR JERSEY</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="logo">FIRE<span>16</span></div>
+    <div class="socials">
+      <a href="#" aria-label="Instagram">IG</a>
+      <a href="#" aria-label="Twitter">X</a>
+      <a href="#" aria-label="Discord">DC</a>
+      <a href="#" aria-label="YouTube">YT</a>
+    </div>
+    <p>© 2026 FIRE SIXTEEN — SSC 2026. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
